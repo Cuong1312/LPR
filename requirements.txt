@@ -1,0 +1,10 @@
+ultralytics
+opencv-python
+matplotlib
+numpy
+ipykernel
+customtkinter
+pandas
+python-dotenv
+easyocr
+Pillow

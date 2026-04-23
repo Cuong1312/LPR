@@ -1,0 +1,19 @@
+# Bỏ qua môi trường ảo
+venv/
+.env
+
+# Bỏ qua dữ liệu ảnh và dataset (rất nặng)
+dataset/
+images/
+
+# Bỏ qua các file cache của Python
+__pycache__/
+*.py[cod]
+
+# Bỏ qua file log và kết quả
+nhat_ky_xe.csv
+*.jpg
+*.png
+
+# Bỏ qua các file model nặng (nếu bạn muốn lưu model trên Drive thay vì GitHub)
+models/
